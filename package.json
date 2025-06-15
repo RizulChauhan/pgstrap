@@ -7,7 +7,7 @@
   "main": "dist/index.cjs",
   "scripts": {
     "test": "npm run build && ava",
-    "build": "tsup ./src/index.ts ./src/cli.ts --outDir ./dist --dts --sourcemap inline",
+    "build": "node init && tsup ./src/index.ts ./src/cli.ts --outDir ./dist --dts --sourcemap inline",
     "format": "biome format . --write",
     "format:check": "biome format ."
   },
@@ -23,6 +23,7 @@
   "license": "MIT",
   "dependencies": {
     "@electric-sql/pglite": "^0.2.10",
+    "pg-gateway": "^0.3.0-beta.4",
     "pg-schema-dump": "^2.0.2",
     "yargs": "^17.7.2"
   },
